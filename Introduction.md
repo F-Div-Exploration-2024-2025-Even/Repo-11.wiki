@@ -9,7 +9,7 @@
 |-----|----|---|
 |1|Ananya|01FE24BCI117|
 |2|Bhagya|
-|3|Chidrup|
+|3|Chidrup|01FE24BCS290|
 |4|Akhil|
 |5|Arihant|
 
