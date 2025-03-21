@@ -28,3 +28,12 @@
 |18|Is it portable?|
 |19|Can the power consumption be adjusted?|
 |20|Can the user control the movements ?|
+
+
+## Problem definition version 1.1 :-
+
+## Problem definition version 1.2 :-
+
+## Problem definition version 1.3 :-
+
+
