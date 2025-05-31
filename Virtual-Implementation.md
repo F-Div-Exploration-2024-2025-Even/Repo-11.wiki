@@ -9,7 +9,7 @@
 ***
 
 ### 1)Shaft
-![shaft](https://github.com/user-attachments/assets/dfbdf505-547e-4dca-b475-e682ebd4ea27)
+
 ## Bill Of Materials
 |Sl.no|Part name/Drawing|Person Responsible|Name of the material|Specifications|Quantity|Fabrication process if needed|
 |-----|-----------------|------------------|--------------------|--------------|--------|-----------------------------|
