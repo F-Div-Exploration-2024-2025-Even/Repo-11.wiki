@@ -15,4 +15,10 @@
 ## Function Clustering
 ![Screenshot 2025-06-07 115633](https://github.com/user-attachments/assets/5aa6bdae-cb65-450e-97c9-c923681780b1)
 
+## Sub Systems Identified
+* ACTIVATING ROTATION
+* MAINTAINING BALANCE AND STABILITY
+* AESTHETIC APPEAL
+* POWER SOURCE
+
 ## Interaction Between Subsystems
