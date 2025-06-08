@@ -24,3 +24,4 @@
 ![WhatsApp Image 2025-06-07 at 11 21 52_eaca9067](https://github.com/user-attachments/assets/aca78a54-8805-4e1c-89be-9fc9362a90b6)
 
 ## Interaction Between Subsystems
+![image](https://github.com/user-attachments/assets/ef7b2e05-308e-4ddf-b142-2846d1e5b909)
