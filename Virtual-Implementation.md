@@ -18,4 +18,11 @@
 |3|Gear 3|
 |4|Front rotary circular pattern|
 |5|Back rotary circular pattern|
-|6|Shaft
+|6|Shaft|
+## 3D Part Modelling
+![Screenshot 2025-06-08 110224](https://github.com/user-attachments/assets/00a4042b-443d-476f-a9e1-44bef7aa79f8)
+![Screenshot 2025-06-08 110400](https://github.com/user-attachments/assets/4169c4fc-37a0-42a9-b100-00763f0168bf)
+![Screenshot 2025-06-08 110438](https://github.com/user-attachments/assets/e0b0ae85-38bb-494c-8b80-39e7989d5fe0)
+![Screenshot 2025-06-08 110529](https://github.com/user-attachments/assets/f6535de1-ebf0-433f-97e2-6947517ef1e2)
+![Screenshot 2025-06-08 110603](https://github.com/user-attachments/assets/b11901ba-d297-4d75-a17c-da852e772a45)
+![Screenshot 2025-06-08 110821](https://github.com/user-attachments/assets/df4386fc-e5f6-4b2a-b146-4d177a7b9a0f)
