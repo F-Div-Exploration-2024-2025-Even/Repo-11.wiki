@@ -54,7 +54,7 @@
   <tbody>
     <tr>
       <td>Foam</td>
-      <td>0.64</td><td>0.64</td><td>0.06</td><td>0.0219</td>
+      <td>0.604</td><td>0.604</td><td>0.06</td><td>0.0219</td>
       <td>0.5037</td>
       <td>1</td>
       <td>0.0219</td>
@@ -63,9 +63,96 @@
       <td>42.8145</td>
     </tr>
    
-  </tbody>
-  <tfoot>
+  
+  </tr>
+  </thead>
+  <tbody>
     <tr>
+      <td>Acrylic</td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>0.334</td>
+      <td>2</td>
+      <td></td>
+      <td>0.334</td>
+      <td>110</td>
+      <td>36.74</td>
     </tr>
-  </tfoot>
-</table>
+
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Aluminium shafts</td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>0.0402</td>
+      <td>2</td>
+      <td>-</td>
+      <td>0.0402</td>
+      <td>155</td>
+      <td>4.96</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C channel</td>
+      <td>0.475</td><td>0.024</td><td>0.012</td><td>0.0001368</td>
+      <td>1.0944</td>
+      <td>1</td>
+      <td>0.0001368</td>
+      <td>1.0944</td>
+      <td>50</td>
+      <td>54.72</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Stainless steel</td>
+      <td>0.3</td><td>0.02</td><td>0.02</td><td>0.00024</td>
+      <td>1.92</td>
+      <td>1</td>
+      <td>0.00024</td>
+      <td>1.92</td>
+      <td>50</td>
+      <td>96</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gear box base(foam)</td>
+      <td>0.14</td><td>0.15</td><td>0.015</td><td>0.00063</td>
+      <td>0.01449</td>
+      <td>2</td>
+      <td>0.00063</td>
+      <td>0.01449/td>
+      <td>85</td>
+      <td>1.23</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gear box</td>
+      <td>0.105</td><td>0.1</td><td>0.005</td><td>0.0002625</td>
+      <td>0.3124</td>
+      <td>1</td>
+      <td>0.0002625</td>
+      <td>0.3124</td>
+      <td>110</td>
+      <td>34.364</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nylon rod</td>
+      <td>0.03</td><td>0.015</td><td>0.27</td><td>0.00019</td>
+      <td>0.2175</td>
+      <td>1</td>
+      <td>0.00019</td>
+      <td>0.2175</td>
+      <td>90</td>
+      <td>19.58</td>
+    </tr>
