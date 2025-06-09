@@ -160,7 +160,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Total EMbodied Energy</td>
+      <td>Total Embodied Energy</td>
       <td>-</td><td>-</td><td>-</td><td>-</td>
       <td>-</td>
       <td>-</td>
