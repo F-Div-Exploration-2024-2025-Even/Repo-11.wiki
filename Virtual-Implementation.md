@@ -7,7 +7,7 @@
 # Embodied Energy Calculation
 | Consumable     | Specifications as per BOM                                                | Qty | Total                                         | Unit Embodied Energy  | Total Embodied Energy |
 |----------------|--------------------------------------------------------------------------|-----|-----------------------------------------------|-----------------------|------------------------|
-|                |Length|Width| Thickness| Volume(m^3)| Weight(Kg)  |                  |     |Volume(m^3)  Weight(Kg)                           |MJ/Kg                 |MJ|--------------------|-----|----------|------------|--------------|
+|                |Length Width Thickness Volume(m^3) Weight(Kg)                 |     |Volume(m^3)  Weight(Kg)                           |MJ/Kg                 |MJ|--------------------|-----|----------|------------|--------------|
 |Foam|0.64           0.64          0.06             0.0219 0.5037|1|0.0219     0.5037|85|42.8145|
 ## 2D-Sketches
 
