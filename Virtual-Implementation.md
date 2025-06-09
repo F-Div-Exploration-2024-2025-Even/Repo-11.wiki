@@ -7,11 +7,12 @@
 # Embodied Energy Calculation
 | Consumable     | Specifications as per BOM                                                | Qty | Total                                         | Unit Embodied Energy  | Total Embodied Energy |
 |----------------|--------------------------------------------------------------------------|-----|-----------------------------------------------|-----------------------|------------------------|
-|                |Length Width Thickness Volume(m^3) Weight(Kg)                    |     |Volume(m^3)  Weight(Kg)                           |MJ/Kg                 |MJ|
+|                |Length|Width| Thickness| Volume(m^3)| Weight(Kg)  |                  |     |Volume(m^3)  Weight(Kg)                           |MJ/Kg                 |MJ|--------------------|-----|----------|------------|--------------|
 |Foam|0.64           0.64          0.06             0.0219 0.5037|1|0.0219     0.5037|85|42.8145|
 ## 2D-Sketches
 
 ***
+
 
 ### 1)Shaft
 
@@ -31,3 +32,46 @@
 ![Screenshot 2025-06-08 110529](https://github.com/user-attachments/assets/f6535de1-ebf0-433f-97e2-6947517ef1e2)
 ![Screenshot 2025-06-08 110603](https://github.com/user-attachments/assets/b11901ba-d297-4d75-a17c-da852e772a45)
 ![Screenshot 2025-06-08 110821](https://github.com/user-attachments/assets/df4386fc-e5f6-4b2a-b146-4d177a7b9a0f)
+
+## Embodied Energy Calculation
+
+<table border="1" cellspacing="0" cellpadding="4">
+  <thead>
+    <tr>
+      <th rowspan="2">Consumable</th>
+      <th colspan="5">Specifications as per BOM</th>
+      <th rowspan="2">Qty</th>
+      <th colspan="2">Total</th>
+      <th rowspan="2">Unit Embodied Energy(MJ/Kg)</th>
+      <th rowspan="2">Total Embodied Energy (MJ)</th>
+    </tr>
+    
+   <tr>
+  <th>Length (m)</th>
+  <th>Width (m)</th>
+  <th>Thickness (m)</th>
+  <th>Volume (m³)</th>
+  <th>Weight(m³)</th>
+  <th>Volume (m³)</th>
+  <th>Weight (kg)</th>
+ 
+  </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Foam</td>
+      <td>0.64</td><td>0.64</td><td>0.06</td><td>0.0219</td>
+      <td>0.5037</td>
+      <td>1</td>
+      <td>0.0219</td>
+      <td>0.5037</td>
+      <td>85</td>
+      <td>42.8145</td>
+    </tr>
+   
+  </tbody>
+  <tfoot>
+    <tr>
+    </tr>
+  </tfoot>
+</table>
