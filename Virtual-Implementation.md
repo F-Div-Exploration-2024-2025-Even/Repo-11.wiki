@@ -123,7 +123,7 @@
     <tr>
       <td>Gear box base(foam)</td>
       <td>0.14</td><td>0.15</td><td>0.015</td><td>0.00063</td>
-      <td>0.01449</td>
+      <td>0.01449<td>
       <td>2</td>
       <td>0.00063</td>
       <td>0.01449/td>
