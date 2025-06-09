@@ -156,3 +156,16 @@
       <td>90</td>
       <td>19.58</td>
     </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Total EMbodied Energy</td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>290.4</td>
+    </tr>
