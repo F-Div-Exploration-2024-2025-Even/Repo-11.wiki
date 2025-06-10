@@ -134,20 +134,20 @@
   </thead>
   <tbody>
     <tr>
-      <td>Gear box</td>
-      <td>0.105</td><td>0.1</td><td>0.005</td><td>0.0002625</td>
-      <td>0.3124</td>
-      <td>1</td>
-      <td>0.0002625</td>
-      <td>0.3124</td>
-      <td>110</td>
-      <td>34.364</td>
+      <td></td>
+      <td></td><td></td><td></td><td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
     </tr>
 </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Nylon rod</td>
+      <td></td>
       <td></td><td></td><td></td><td></td>
       <td></td>
       <td>1</td>
@@ -161,11 +161,11 @@
   <tbody>
     <tr>
       <td>Total Embodied Energy</td>
-      <td>-</td><td>-</td><td>-</td><td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
-      <td>-</td>
+      <td></td><td></td><td></td><td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
       <td></td>
     </tr>
