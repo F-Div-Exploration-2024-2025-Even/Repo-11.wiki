@@ -1,4 +1,6 @@
 ## Flow Chart 
+![image](https://github.com/user-attachments/assets/bed8c417-ebc1-489a-996b-159184eb99d0)
+
 
 ## Circuit Diagram
 ![circuit diagram](https://github.com/user-attachments/assets/273e31dc-666d-4e4d-8897-376fdead21f8)
