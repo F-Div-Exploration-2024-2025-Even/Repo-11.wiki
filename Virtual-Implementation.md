@@ -70,9 +70,9 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td><td>-</td><td>-</td><td>-</td>
-      <td></td>
+      <td>Acrylic</td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>0.334</td>
       <td></td>
       <td></td>
       <td></td>
@@ -84,22 +84,9 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-</tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
+      <td>Aluminium Shafts</td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>0.0402</td>
       <td></td>
       <td></td>
       <td></td>
@@ -110,9 +97,9 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
+      <td>C Channel</td>
+      <td>0.475</td><td>0.024</td><td>0.012</td><td>0.0001368</td>
+      <td>1.0944</td>
       <td></td>
       <td></td>
       <td></td>
@@ -123,7 +110,20 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
+      <td>Stainless Steel</td>
+      <td>0.3</td><td>0.02</td><td>0.02</td><td>0.00024</td>
+      <td>1.92</td>
+      <td>1</td>
+      <td>0.00024</td>
+      <td>1.92</td>
+      <td>50</td>
+      <td>54.72</td>
+    </tr>
+</tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gear Box Base(foam)</td>
       <td></td><td></td><td></td><td></td>
       <td></td>
       <td></td>
@@ -136,7 +136,7 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
+      <td>Gear Box</td>
       <td></td><td></td><td></td><td></td>
       <td></td>
       <td></td>
@@ -149,7 +149,7 @@
   </thead>
   <tbody>
     <tr>
-      <td></td>
+      <td>Nylon Rod</td>
       <td></td><td></td><td></td><td></td>
       <td></td>
       <td>1</td>
