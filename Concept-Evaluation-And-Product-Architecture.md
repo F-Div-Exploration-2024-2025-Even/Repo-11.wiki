@@ -22,3 +22,4 @@
 * POWER SOURCE
 
 ## Interaction Between Subsystems
+![image](https://github.com/user-attachments/assets/afa0c397-6507-42e4-9abc-8ebc59829cc8)
