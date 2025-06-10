@@ -124,50 +124,50 @@
   <tbody>
     <tr>
       <td>Gear Box Base(foam)</td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>/td>
-      <td></td>
-      <td></td>
+      <td>0.14</td><td>0.15</td><td>0.015</td><td>0.00063</td>
+      <td>0.01449</td>
+      <td>2</td>
+      <td>0.00063</td>
+      <td>0.01449</td>
+      <td>85</td>
+      <td>1.23</td>
     </tr>
 </tr>
   </thead>
   <tbody>
     <tr>
       <td>Gear Box</td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>0.105</td><td>0.1</td><td>0.005</td><td>0.0.0002625</td>
+      <td><0.3124/td>
+      <td>1</td>
+      <td>0.0002625</td>
+      <td>0.3124</td>
+      <td>110</td>
+      <td>34.364</td>
     </tr>
 </tr>
   </thead>
   <tbody>
     <tr>
       <td>Nylon Rod</td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
+      <td>0.03</td><td>0.015</td><td>0.27</td><td>0.00019</td>
+      <td>0.2175</td>
       <td>1</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>0.00019</td>
+      <td>0.2175</td>
+      <td>90</td>
+      <td>19.58</td>
     </tr>
 </tr>
   </thead>
   <tbody>
     <tr>
       <td>Total Embodied Energy</td>
-      <td></td><td></td><td></td><td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
+      <td>-</td><td>-</td><td>-</td><td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>-</td>
+      <td>290.4</td>
     </tr>
