@@ -5,7 +5,6 @@
 ## Circuit Diagram
 ![circuit diagram](https://github.com/user-attachments/assets/273e31dc-666d-4e4d-8897-376fdead21f8)
 
-## 2D-Sketches
 
 ***
 
@@ -13,14 +12,8 @@
 ### 1)Shaft
 
 ## Bill Of Materials
-|Sl.no|Part name/Drawing|Person Responsible|Name of the material|Specifications|Quantity|Fabrication process if needed|
-|-----|-----------------|------------------|--------------------|--------------|--------|-----------------------------|
-|1|Gear 1|
-|2|Gear 2|
-|3|Gear 3|
-|4|Front rotary circular pattern|
-|5|Back rotary circular pattern|
-|6|Shaft|
+![image](https://github.com/user-attachments/assets/f7b42092-53d1-43eb-9480-19b2a7597176)
+
 ## 3D Part Modelling
 ![Screenshot 2025-06-08 110224](https://github.com/user-attachments/assets/00a4042b-443d-476f-a9e1-44bef7aa79f8)
 ![Screenshot 2025-06-08 110400](https://github.com/user-attachments/assets/4169c4fc-37a0-42a9-b100-00763f0168bf)
