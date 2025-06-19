@@ -9,10 +9,10 @@
 ***
 
 
-### 1)Shaft
+### 
 
 ## Bill Of Materials
-![image](https://github.com/user-attachments/assets/f7b42092-53d1-43eb-9480-19b2a7597176)
+![image](https://github.com/user-attachments/assets/dbefde21-d3bc-4c99-9c3a-fddbe750edc3)
 
 ## 3D Part Modelling
 ![Screenshot 2025-06-08 110224](https://github.com/user-attachments/assets/00a4042b-443d-476f-a9e1-44bef7aa79f8)
